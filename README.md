@@ -1,3 +1,46 @@
+# IdeaCon: Databases and Data Modeling
+
+This is my submission for the Impact team technical assessment.
+
+## What the app teaches
+
+-**Relational Basics** - tables, rows/columns, primary keys and foreign keys, and how the quiz schema maps to these concepts.
+- **Data Modeling** – identifying objects (Question, Option, Vote, Comment, Page) and relationships (one-to-many)
+- **SQL & Queries** – how SELECT, WHERE, JOIN, and an upsert (`ON CONFLICT`) power the live quiz results and vote updates.
+
+Each page presents a short written lesson, followed by a quiz with live results and a comment section for discussion.
+
+## Tech stack
+
+- **Frontend**
+  - React (Vite)
+  - React Router
+  - Material UI (MUI) for layout and styling
+
+- **Backend**
+  - Node.js + Express
+  - `pg` for PostgreSQL access
+  - `dotenv` for environment variables
+
+- **Database**
+  - PostgreSQL
+  - Tables: `quiz_questions`, `quiz_options`, `quiz_votes`, `comments`
+  - A `UNIQUE (question_id, user_name)` constraint on `quiz_votes` enforces “one vote per user per question” while still allowing users to change their vote.
+
+## Running locally
+
+### Backend
+
+```bash
+cd backend
+cp .env.example .env   # fill in your DATABASE_URL or connection fields
+npm install
+npm run seed           # seed quiz questions/options
+npm run dev            # start backend on http://localhost:4000
+
+
+
+
 # 💡 Impact Team Technical Assessment Spring 2026 💡
 <img width="1388" height="500" align="center" alt="ideaCon" src="https://github.com/user-attachments/assets/a03ac938-050b-4c5c-99af-76a532ec9524" />
 
