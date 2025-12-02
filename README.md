@@ -1,42 +1,288 @@
-# 💡 Impact Team Technical Assessment Spring 2026 💡
-<img width="1388" height="500" align="center" alt="ideaCon" src="https://github.com/user-attachments/assets/a03ac938-050b-4c5c-99af-76a532ec9524" />
+# ⚛️ Quantum Entanglement: An Interactive Learning Experience
 
+> _"Spooky action at a distance"_ — Albert Einstein
 
-Congratulations on reaching the next step of the application process! This phase is the most important one in the entire process, as it assesses your ability to create a web app using both tools you're familiar with and ones you probably aren't and will have to pick up as you go. This is one of the most important skills for a web developer to cultivate.
+An interactive educational website that teaches the fascinating world of quantum entanglement through immersive 3D visualizations, interactive quizzes, and hands-on simulations. Built for Hack4Impact IdeaCon 2026.
 
-By **Monday, December 1st, 2025 at 11:59pm**, you must fork this repository and submit a PR (pull request) to this repository with both your completed version of the app and a screen recording of you walking me through your app's features.
+![React](https://img.shields.io/badge/React-18.x-61DAFB?logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript)
+![Three.js](https://img.shields.io/badge/Three.js-r158-000000?logo=three.js)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-3.x-06B6D4?logo=tailwindcss)
+![Node.js](https://img.shields.io/badge/Node.js-18.x-339933?logo=node.js)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15.x-4169E1?logo=postgresql)
 
-## Your Task
-I feel like I've been a little bit too in my niche lately. A lot of the stuff I've been reading and learning about has been exclusively in fields I know a lot about. So I want to use this technical assessment as a chance for you to **teach me something new**.
+## 🌟 Features
 
-To do this, I am hosting **Hack4Impact IdeaCon**! Your technical assessment will be a submission to this (fictional) event; with this framing, you will create a website that can be easily and intuitively navigated through as if it was a part of a stand in a convention. It should summarize whatever you want to teach me on an interactive, aesthetically interesting home page, but have more threads of information, pages, etc. as you see fit for those who want to learn in more detail. It will also include some interactive pieces.
+### 📚 Comprehensive Learning Modules
 
-In particular, your app should include the following features:
-- An interesting and beautiful frontend design with a catchy title and cool fonts and colors that looks good on any screen size.
-- A home page with a summary about the interesting thing you want to teach me about. I was originally planning for this to be purely academic (e.g. math, CS, physics, engineering) topics but I am expanding it to include anything. However, you should be able to teach about whatever you choose in a clear way and go in-depth about it. If your subject matter is particularly engaging, that will reflect positively on your application.
-- Extra pages with more detailed information on certain topics. Make your website intuitive to navigate through, both within the pages themselves and in your choice of pages. You can structure your website however you see fit.
-- A poll/quiz feature where you can check that the user is aborbing the information your website teaches about well. These quiz questions should be scattered throughout the website, and they should tell the user whether they got the answer right or not once they select it. Additionally, it should show a live count of results (like a social media poll) with the names of the users who have voted for each option. You should take time to make sure your UI for this component is intuitive to use while still including all of the features listed. A user should be able to change their result if they want, and this should be reflected in the result count.
-- A comment feature on each page where users can offer feedback or ask questions based on the lesson on the page. The home page does not need a comment section, but every other page should have one.
-- Deploy the frontend and backend if you can using some of the free deployment tools we talked about in the workshops!
+- **What is Entanglement?** - Introduction to quantum entanglement with the "magic coins" analogy
+- **EPR Paradox** - Einstein's challenge to quantum mechanics and the Einstein-Bohr debate
+- **Bell's Theorem** - The mathematical proof that changed physics forever
+- **Famous Experiments** - From Aspect's 1982 breakthrough to the 2022 Nobel Prize
+- **Real Applications** - Quantum cryptography, computing, and teleportation
 
-You should prompt the user for their name the first time they interact with something, but then store it locally. Quiz results and comments should be stored in an external database and saved. You do not need to add account/authentication features to your website; if the user refreshes the site, you can ask for their name again when they interact with something.
+### 🎮 Interactive 3D Visualizations
 
-**If you don't finish everything on time, just submit what you have. Partial submissions will still be considered. Please try to give yourself adequate time to work on this project, though. Start it as early as you can!**
+- **Entangled Particles** - Watch particles correlate in real-time
+- **Bell Test Apparatus** - Simulate the famous experiment with adjustable polarizers
+- **Aspect's Experiment** - See fast-switching polarizers in action
+- **Quantum Computer** - Visualize qubits, gates, and entanglement creation
+- **Quantum Teleportation** - Step-by-step protocol animation
 
-## Things to Consider
-This task is tough and time-intensive! Try your best with it. I am really excited to see what you come up with. Please start working on it early, and budget your time well. I am going to be strict about the deadline.
+### 🧠 Learning Features
 
-I highly encourage you to take this opportunity to learn about and use web development tools that you are not familiar with. One of the most important skills as a web developer is to be able to understand and read documentation. Submissions that go beyond what we covered in JDT will be valued higher, but you must understand your code! You will be asked about it during your interview, if you reach that step.
+- **Multiple Choice Quizzes** - Test your understanding with instant feedback
+- **AI-Graded Short Answers** - Get personalized feedback powered by Google Gemini
+- **Live Poll Results** - See how other learners answered
+- **Progress Tracking** - Track pages visited and quizzes completed
+- **Achievement System** - Unlock 13 achievements as you learn
+- **ELI5 Mode** - Toggle between Simple, Standard, and Advanced explanations
+- **Interactive Glossary** - Quick access to quantum physics terminology
+- **Knowledge Gap Analysis** - Identify areas that need review
+- **Quantum Escape Room** - Test your knowledge with puzzle challenges
 
-I have a few pieces of advice for you:
-- Don't skimp out on the frontend. I want your sites to look pretty, so really make an effort to give them a nice visual aesthetic. You are welcome to use a UI library such as [Material UI](https://mui.com/material-ui/all-components/).
-- Feel free to use my technical assessment when I applied for Impact Team, [Our Republic](https://our-republic.vercel.app/), as a model and a guide for you. It has some of the features we didn't cover in the JDT workshops, such as multiple pages, so feel free to copy my main.jsx code from there when working to implement that. You can access the code for it [here](https://github.com/adam-godel/our-republic/).
-- You may want to look over the [Glued Trees](https://gluedtrees.com/) website I made after I worked on a research project in summer 2024. This is kind of along the lines of what I'm thinking of, but your website should look better and have a lot more features than this one does.
-  
-Most importantly, try your best to just make something you're proud of! **If you're unable to implement every feature of the site, that's okay, just submit whatever you have.** Please really try to give yourself the time you need to work on it, though.
+### 💬 Community Features
 
-## A Note on LLMs
-You are welcome to use LLMs to help you with anything you need for this project. However, please make sure you understand any code produced by a LLM that you use, since I may be asking you about your code during the interview, if you are invited to it.
+- **Comment Sections** - Discuss and ask questions on each page
+- **Share Progress** - Share your learning achievements
 
-## Good Luck!
-I'm really excited to see what you produce! Try your best with it and don't worry if you can't figure out everything. Submit whatever you have as a PR following the template in [pr_template.md](pr_template.md). I hope you enjoy working on this and feel proud enough of it to use it as a project or a demo of your abilities on your portfolio :)
+## 🛠️ Tech Stack
+
+### Frontend
+
+- **React 18** with TypeScript
+- **Vite** for fast development and building
+- **React Three Fiber** + **Three.js** for 3D visualizations
+- **Tailwind CSS** for styling
+- **Framer Motion** for animations
+- **React Router** for navigation
+
+### Backend
+
+- **Node.js** with Express
+- **PostgreSQL** database
+- **Google Gemini AI** for short answer grading
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm or yarn
+- PostgreSQL database (for backend features)
+
+### Frontend Setup
+
+```bash
+# Navigate to frontend
+cd frontend
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+```
+
+The frontend will be available at `http://localhost:5173`
+
+### Backend Setup
+
+```bash
+# Navigate to backend
+cd backend
+
+# Install dependencies
+npm install
+
+# Create .env file
+cp .env.example .env
+
+# Add your environment variables:
+# DATABASE_URL=your_postgres_connection_string
+# GEMINI_API_KEY=your_google_gemini_api_key
+# PORT=5001
+
+# Start development server
+npm run dev
+```
+
+The backend API will be available at `http://localhost:5001`
+
+### Environment Variables
+
+#### Backend (.env)
+
+```env
+DATABASE_URL=postgresql://user:password@host:5432/database
+GEMINI_API_KEY=your_gemini_api_key
+NODE_ENV=development
+PORT=5001
+```
+
+#### Frontend (.env)
+
+```env
+VITE_API_URL=http://localhost:5001
+```
+
+## 📁 Project Structure
+
+```
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Achievements.tsx        # Achievement system
+│   │   │   ├── AspectExperiment3D.tsx  # Aspect experiment visualization
+│   │   │   ├── BellTestApparatus.tsx   # Bell test simulation
+│   │   │   ├── CommentSection.tsx      # Page comments
+│   │   │   ├── ELI5Mode.tsx            # Explanation level toggle
+│   │   │   ├── EntangledParticles3D.tsx# Particle visualization
+│   │   │   ├── EscapeRoom.tsx          # Puzzle game
+│   │   │   ├── Glossary.tsx            # Interactive glossary
+│   │   │   ├── KnowledgeGaps.tsx       # Learning analytics
+│   │   │   ├── MultipleChoiceQuiz.tsx  # Quiz component
+│   │   │   ├── Navbar.tsx              # Navigation
+│   │   │   ├── ProgressTracker.tsx     # Learning progress
+│   │   │   ├── QuantumComputer3D.tsx   # Quantum computer viz
+│   │   │   ├── QuantumTeleportation3D.tsx # Teleportation viz
+│   │   │   ├── QuizStats.tsx           # Quiz statistics
+│   │   │   ├── ReadingProgress.tsx     # Page reading tracker
+│   │   │   ├── ShortAnswerQuiz.tsx     # AI-graded questions
+│   │   │   └── ...
+│   │   ├── pages/
+│   │   │   ├── Home.tsx                # Landing page
+│   │   │   ├── WhatIsEntanglement.tsx  # Intro module
+│   │   │   ├── EPRParadox.tsx          # EPR module
+│   │   │   ├── BellsTheorem.tsx        # Bell's theorem module
+│   │   │   ├── FamousExperiments.tsx   # Experiments module
+│   │   │   ├── Applications.tsx        # Applications module
+│   │   │   └── EscapeRoomPage.tsx      # Escape room
+│   │   ├── utils/
+│   │   │   └── api.ts                  # API client
+│   │   ├── App.tsx                     # Main app component
+│   │   └── main.tsx                    # Entry point
+│   ├── package.json
+│   ├── tailwind.config.js
+│   └── vite.config.ts
+│
+├── backend/
+│   ├── server.js                       # Express server & routes
+│   ├── package.json
+│   └── .env.example
+│
+├── pr_template.md                      # PR submission template
+└── README.md
+```
+
+## 🎯 API Endpoints
+
+| Method | Endpoint                        | Description                    |
+| ------ | ------------------------------- | ------------------------------ |
+| `GET`  | `/api/health`                   | Health check & database status |
+| `POST` | `/api/quiz/submit`              | Submit quiz answer             |
+| `GET`  | `/api/quiz/results/:questionId` | Get live poll results          |
+| `POST` | `/api/grade-answer`             | AI grade short answer (Gemini) |
+| `POST` | `/api/comments`                 | Add a comment                  |
+| `GET`  | `/api/comments/:pageId`         | Get comments for a page        |
+
+## 🌐 Deployment
+
+### Frontend (Vercel)
+
+1. Go to [vercel.com](https://vercel.com) and connect your GitHub repo
+2. Set **Root Directory** to `frontend`
+3. Framework will auto-detect as Vite
+4. Add environment variable: `VITE_API_URL=https://your-backend.up.railway.app`
+5. Deploy!
+
+### Backend (Railway)
+
+1. Go to [railway.app](https://railway.app) and connect your GitHub repo
+2. Set **Root Directory** to `backend`
+3. Add a **PostgreSQL** database (Railway auto-creates `DATABASE_URL`)
+4. Add environment variables:
+   - `GEMINI_API_KEY` - Your Google Gemini API key
+   - `NODE_ENV` - `production`
+   - `PORT` - `3000`
+5. Generate a public domain under **Settings → Networking**
+6. Deploy!
+
+## 🏆 Achievements
+
+| Achievement             | Description                | Requirement              |
+| ----------------------- | -------------------------- | ------------------------ |
+| 🔍 Quantum Curious      | Begin your quantum journey | Visit your first page    |
+| 📚 Eager Learner        | Explore half the content   | Visit 3 topic pages      |
+| ⭐ Knowledge Seeker     | Complete all topics        | Visit all 5 topic pages  |
+| 🎯 First Steps          | Start testing yourself     | Complete your first quiz |
+| 🔥 On Fire              | Build a streak             | Get 3 correct in a row   |
+| 🧠 Quiz Master          | Become a quiz expert       | Complete 10 quizzes      |
+| 💯 Perfectionist        | Achieve perfection         | Get 5 perfect scores     |
+| ✍️ Deep Thinker         | Show your understanding    | Complete a short answer  |
+| 💬 Conversation Starter | Join the discussion        | Post your first comment  |
+| ⏱️ Dedicated Student    | Invest time in learning    | Spend 10+ minutes        |
+| 🏅 Bell Test Expert     | Master the theorem         | Complete Bell's theorem  |
+| 🚀 Quantum Pioneer      | Nearly there!              | Unlock 10 achievements   |
+| 🏆 Quantum Master       | Ultimate achievement       | Complete everything      |
+
+## 🎨 Design System
+
+### Color Palette
+
+- **Quantum Cyan**: `#06b6d4` - Primary accent
+- **Entangled Purple**: `#a855f7` - Secondary accent
+- **Success Green**: `#10b981`
+- **Warning Amber**: `#f59e0b`
+- **Error Red**: `#ef4444`
+
+### Typography
+
+- **Display**: Bold, gradient text for headings
+- **Body**: Clean, readable sans-serif
+- **Code**: Monospace for quantum notation (|ψ⟩, |Φ⁺⟩)
+
+### Components
+
+- Light mode UI with gradient accents
+- Dark 3D visualization backgrounds for contrast
+- Rounded cards with subtle shadows
+- Interactive hover states
+
+## 📱 Responsive Design
+
+The website is fully responsive:
+
+- 📱 **Mobile** (320px+) - Stacked layouts, touch-friendly
+- 💻 **Desktop** (1024px+) - Full layouts with sidebars
+
+## 🔬 Learning Outcomes
+
+After completing this course, learners will understand:
+
+1. **What quantum entanglement is** and why Einstein called it "spooky"
+2. **The EPR Paradox** and the debate between Einstein and Bohr
+3. **Bell's Theorem** and why it rules out local hidden variables
+4. **How experiments proved** quantum mechanics correct
+5. **Real-world applications** in cryptography, computing, and teleportation
+
+## 🧪 Running Tests
+
+```bash
+# Frontend
+cd frontend
+npm run test
+
+# Build check
+npm run build
+```
+
+## 📄 License
+
+This project was created for Hack4Impact IdeaCon 2026.
+
+<p align="center">
+  <strong>Made with ❤️ and quantum superposition</strong>
+  <br>
+  <em>The particles may be entangled, but learning should be fun!</em>
+</p>
