@@ -1,0 +1,40 @@
+# Root level .gitignore for monorepo
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Temporary files
+*.tmp
+*.temp
+.cache
+
+# Logs
+*.log
+
+# Environment files (root level if any)
+.env
+.env.local
+
+# Documentation files
+about-assessment.md
+
+client/node_modules
+server/node_modules
